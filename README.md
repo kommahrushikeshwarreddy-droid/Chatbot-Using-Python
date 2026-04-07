@@ -1,0 +1,1 @@
+Developed a Chatbot using Python to simulate human conversation and respond to user queries. Implemented basic Natural Language Processing techniques using libraries like NLTK to understand user input and generate appropriate responses. The chatbot can answer common questions and demonstrate conversational AI concepts. 🤖
